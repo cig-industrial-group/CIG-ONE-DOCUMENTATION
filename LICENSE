@@ -1,0 +1,113 @@
+LICENCIA PROPIETARIA Y PRIVADA — CIG ONE
+=========================================
+
+Copyright (c) 2026 Emmanuel Caballero de la Rosa. Todos los derechos reservados.
+All rights reserved.
+
+Titular:   Emmanuel Caballero de la Rosa
+Ubicación: Tijuana, Baja California, México
+Contacto:  emmanuel@emmanuel-mx.com
+           caballeroemanuel966@gmail.com
+
+
+1. OBJETO
+
+Este software, denominado "CIG ONE" (incluyendo CIG CORE, todos sus módulos,
+código fuente, código objeto, esquemas de base de datos, contratos, interfaces,
+arquitectura, diseños, documentación, ADRs y demás materiales asociados; en
+adelante, el "Software"), es propiedad exclusiva del Titular.
+
+
+2. AUSENCIA DE LICENCIA
+
+El Software NO es de código abierto. Su disponibilidad en cualquier repositorio,
+equipo, red o medio NO otorga licencia, permiso ni derecho alguno sobre el mismo,
+ni expreso ni implícito. Todo derecho no concedido expresamente por escrito por
+el Titular queda reservado.
+
+
+3. PROHIBICIONES
+
+Sin autorización previa, expresa y por escrito del Titular, queda prohibido:
+
+a) Copiar, reproducir, descargar o almacenar el Software, total o parcialmente.
+b) Modificar, adaptar, traducir o crear obras derivadas.
+c) Distribuir, publicar, sublicenciar, vender, arrendar, prestar o transferir
+   el Software a terceros.
+d) Ejecutar, desplegar o utilizar el Software en entornos de desarrollo,
+   pruebas o producción.
+e) Descompilar, aplicar ingeniería inversa o intentar obtener el código fuente
+   o la lógica interna, salvo en los casos en que la ley lo permita de forma
+   imperativa.
+f) Eliminar o alterar avisos de derechos de autor, titularidad o
+   confidencialidad.
+g) Utilizar el Software, su arquitectura o su documentación para entrenar
+   modelos de inteligencia artificial o construir productos competidores o
+   equivalentes.
+
+
+4. CONFIDENCIALIDAD
+
+El Software y su documentación constituyen información confidencial y secreto
+industrial del Titular. Quien tenga acceso a ellos, por cualquier medio, se
+obliga a mantener su confidencialidad y a no divulgarlos.
+
+
+5. RELACIÓN CON CABALLERO INDUSTRIAL GROUP
+
+5.1 CABALLERO INDUSTRIAL GROUP ("CIG") es la destinataria prevista del Software
+    y una posible cesionaria de derechos.
+
+5.2 Esta Licencia NO otorga a CIG derecho alguno de propiedad, uso, explotación
+    ni acceso al código fuente.
+
+5.3 Cualquier cesión de derechos patrimoniales o licencia de uso a favor de CIG
+    solo surtirá efectos mediante un convenio escrito, firmado por el Titular y
+    por representante legalmente facultado de CIG, que precise alcance,
+    contraprestación, vigencia y demás condiciones. Mientras tal convenio no se
+    formalice, el Software permanece bajo titularidad exclusiva del Titular.
+
+5.4 Ninguna conducta, uso, comunicación, colaboración, inversión de tiempo o
+    recursos ni desarrollo conjunto de hecho se interpretará como cesión,
+    licencia o renuncia de derechos por parte del Titular.
+
+
+6. DERECHOS MORALES
+
+Se reconoce en todo momento la autoría del Titular sobre el Software, conforme
+a la legislación aplicable en materia de derechos de autor.
+
+
+7. SIN GARANTÍA
+
+EL SOFTWARE SE PROPORCIONA "TAL CUAL", SIN GARANTÍA DE NINGÚN TIPO, EXPRESA O
+IMPLÍCITA, INCLUYENDO, SIN LIMITAR, GARANTÍAS DE COMERCIALIZACIÓN, IDONEIDAD
+PARA UN PROPÓSITO PARTICULAR Y NO INFRACCIÓN. EN LA MEDIDA PERMITIDA POR LA LEY,
+EL TITULAR NO SERÁ RESPONSABLE DE DAÑOS DERIVADOS DEL USO O IMPOSIBILIDAD DE USO
+DEL SOFTWARE.
+
+
+8. INCUMPLIMIENTO
+
+Cualquier uso no autorizado constituye violación de los derechos del Titular y
+lo faculta para ejercer las acciones civiles, administrativas y penales que
+correspondan.
+
+
+9. LEY APLICABLE Y JURISDICCIÓN
+
+Esta Licencia se rige por las leyes de los Estados Unidos Mexicanos. Para su
+interpretación y cumplimiento, las partes se someten a los tribunales
+competentes de Tijuana, Baja California, renunciando a cualquier otro fuero que
+pudiera corresponderles.
+
+
+---------------------------------------------------------------------------
+ENGLISH SUMMARY (for reference; the Spanish text prevails)
+
+PROPRIETARY AND PRIVATE LICENSE. Copyright (c) 2026 Emmanuel Caballero de la
+Rosa. All rights reserved. This software is not open source. No right to use,
+copy, modify, distribute, deploy or reverse engineer is granted without prior
+written authorization from the Owner. Caballero Industrial Group (CIG) holds no
+rights to this software unless and until a written, signed assignment or
+license agreement is formalized between the parties.
