@@ -23,6 +23,14 @@ Cada ADR sigue el formato estándar de Michael Nygard y está alineado con ISO 2
 | [ADR-014](014-internacionalizacion-es-en.md) | Internacionalización Bilingüe (ES/EN) | ✅ Aceptado | 2026-12-04 |
 | [ADR-015](015-estrategia-pruebas.md) | Estrategia de Pruebas (Unitarias, E2E, Seguridad) | ✅ Aceptado | 2026-12-04 |
 
+## ADRs de Implementación (Tareas 014-017)
+
+| ID | Título | Estado | Fecha |
+|---|---|---|---|
+| [ADR-016](016-carga-dinamica-modulos.md) | Estrategia de Carga Dinámica de Módulos | ✅ Aceptado | 2026-12-10 |
+| [ADR-017](017-estrategia-multi-empresa.md) | Estrategia Multi-Empresa (Aislamiento de Datos) | ✅ Aceptado | 2026-12-10 |
+| [ADR-018](018-hardening-seguridad.md) | Hardening de Seguridad (Headers, Zod, Rate Limiting, PII) | 🔄 Pendiente de Aprobación | 2026-12-12 |
+
 ## Convenciones de Estado
 
 - ✅ **Aceptado**: Decisión aprobada y en implementación
