@@ -1,6 +1,7 @@
 # ADR-014: Internacionalización Bilingüe (ES/EN)
 
 ## Estado
+
 **✅Aceptado (2026-12-04)**
 
 ## Contexto
@@ -18,15 +19,15 @@ Implementar **internacionalización bilingüe** con las siguientes característi
 ```typescript
 export const diccionario = {
   es: {
-    "comun.guardar": "Guardar",
-    "comun.cancelar": "Cancelar",
+    'comun.guardar': 'Guardar',
+    'comun.cancelar': 'Cancelar',
     // ...
   },
   en: {
-    "comun.guardar": "Save",
-    "comun.cancelar": "Cancel",
+    'comun.guardar': 'Save',
+    'comun.cancelar': 'Cancel',
     // ...
-  }
+  },
 };
 ```
 

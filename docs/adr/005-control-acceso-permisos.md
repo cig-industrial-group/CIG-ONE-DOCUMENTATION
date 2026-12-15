@@ -1,6 +1,7 @@
 # ADR-005: Control de Acceso por Permisos Granulares
 
 ## Estado
+
 **✅Aceptado (2026-12-04)**
 
 ## Contexto
@@ -22,11 +23,7 @@ Implementar un modelo de **control de acceso basado en permisos granulares** con
 - Tabla `Rol` con campo `permisos` (JSON array de strings):
 
 ```json
-[
-  "core.usuarios.ver",
-  "core.usuarios.gestionar",
-  "manufacturing.almacen.ver"
-]
+["core.usuarios.ver", "core.usuarios.gestionar", "manufacturing.almacen.ver"]
 ```
 
 Cada permiso sigue el formato:

@@ -1,9 +1,11 @@
 # ADR-009: PostgreSQL 16+ Obligatorio
 
 ## Estado
+
 **✅ Aceptado (2026-12-04)**
 
 ## Contexto
+
 CIG ONE requiere un motor de base de datos que:
 
 - Soporte tipos numéricos exactos (`NUMERIC`) con precisión arbitraria.
@@ -13,9 +15,11 @@ CIG ONE requiere un motor de base de datos que:
 - Sea ampliamente soportado y documentado.
 
 ## Decisión
+
 Adoptar **PostgreSQL 16+** como motor de base de datos obligatorio.
 
 ### Justificación
+
 - **Tipos numéricos exactos**: `NUMERIC` nativo con precisión arbitraria.
 - **Transacciones avanzadas**: Soporte completo de `SERIALIZABLE` y bloqueo pessimista.
 - **JSON nativo**: Tipos `JSONB` eficientes para almacenamiento de datos semi-estructurados.
@@ -25,15 +29,18 @@ Adoptar **PostgreSQL 16+** como motor de base de datos obligatorio.
 ## Consecuencias
 
 ### Positivas
+
 - **Funcionalidades avanzadas**: Acceso a características de base de datos de clase empresarial.
 - **Seguridad mejorada**: Row-Level Security y cifrado en reposo.
 - **Escalabilidad**: Soporte para particionamiento, replicación y clustering.
 
 ### Negativas
+
 - **Complejidad operativa**: PostgreSQL requiere más configuración y mantenimiento que SQLite.
   - **Mitigación**: Scripts de despliegue automatizados (`deploy.sh`, `docker-compose.yml`).
 
 ### Riesgos
+
 - **Vendor lock-in**: Dependencia de características específicas de PostgreSQL.
   - **Mitigación**: Uso de Prisma ORM para abstraer la capa de persistencia (aunque se usan anotaciones específicas de PostgreSQL como `@db.Decimal`).
 

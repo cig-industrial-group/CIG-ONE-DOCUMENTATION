@@ -1,6 +1,7 @@
 # CIG ONE - Índice de Decisiones Arquitectónicas (ADR)
 
 Este documento lista todas las decisiones arquitectónicas fundamentales del sistema CIG ONE.
+
 Cada ADR sigue el formato estándar de Michael Nygard y está alineado con ISO 27001, NIST SP 800-53 y OWASP ASVS.
 
 ## ADRs Fundacionales
@@ -22,10 +23,13 @@ Cada ADR sigue el formato estándar de Michael Nygard y está alineado con ISO 2
 | [ADR-013](013-stack-tecnologico.md) | Stack Tecnológico (Next.js 16, Bun, TypeScript) | ✅ Aceptado | 2026-12-04 |
 | [ADR-014](014-internacionalizacion-es-en.md) | Internacionalización Bilingüe (ES/EN) | ✅ Aceptado | 2026-12-04 |
 | [ADR-015](015-estrategia-pruebas.md) | Estrategia de Pruebas (Unitarias, E2E, Seguridad) | ✅ Aceptado | 2026-12-04 |
+| [ADR-016](016-carga-dinamica-modulos.md) | Estrategia de Carga Dinámica de Módulos | ✅ Aceptado | 2026-12-10 |
+| [ADR-017](017-estrategia-multi-empresa-aislamiento-datos.md) | Estrategia Multi-Empresa (Aislamiento de Datos) | ✅ Aceptado | 2026-12-10 |
+| [ADR-018](018-correcciones-samples-implementacion.md) | Correcciones Técnicas sobre los Samples de Implementación de TAREAs 001–017 | ✅ Aceptado | 2026-12-12 |
 
 ## Convenciones de Estado
 
-- ✅ **Aceptado**: Decisión aprobada y en implementación
-- 🔄 **Propuesto**: En revisión, no aprobado aún
-- ❌ **Rechazado**: Alternativa considerada pero descartada
-- 📝 **Obsoleto**: Reemplazado por otro ADR
+- ✅ **Aceptado**: Decisión aprobada y en implementación.
+- 🔄 **Propuesto**: En revisión, no aprobado aún.
+- ❌ **Rechazado**: Alternativa considerada pero descartada.
+- 📝 **Obsoleto**: Reemplazado por otro ADR.

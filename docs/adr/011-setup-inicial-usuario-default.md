@@ -1,6 +1,7 @@
 # ADR-011: Setup Inicial con Usuario por Defecto y Cambio Obligatorio de Contraseña
 
 ## Estado
+
 **✅Aceptado (2026-12-04)**
 
 ## Contexto

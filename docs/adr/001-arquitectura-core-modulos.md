@@ -1,9 +1,11 @@
 # ADR-001: Arquitectura Core + Módulos Descargables
 
 ## Estado
+
 **✅ Aceptado (2026-12-04)**
 
 ## Contexto
+
 CIG ONE debe distribuirse bajo un modelo on-premise donde cada cliente instala el sistema en su propia infraestructura (servidor dedicado o nube privada). El modelo de negocio requiere:
 
 1. **Licenciamiento granular por módulos**: El cliente adquiere solo los módulos que necesita (Manufacturing, IQC, Supply, etc.).
@@ -12,10 +14,13 @@ CIG ONE debe distribuirse bajo un modelo on-premise donde cada cliente instala e
 4. **Escalabilidad del ecosistema**: Nuevos módulos deben poder incorporarse sin modificar el Core.
 
 ## Decisión
+
 Adoptar una arquitectura de **Core + Módulos Descargables** con las siguientes características:
 
 ### 1. Core (Cascarón Base)
+
 El Core es un sistema mínimo que contiene exclusivamente:
+
 - **Autenticación y gestión de usuarios**: Login, logout, recuperación de contraseña, gestión de roles y permisos.
 - **Validación de licencias**: Activación, validación periódica, grace period.
 - **Bootstrap remoto**: Obtención de URLs de configuración desde un servidor central firmado criptográficamente.
@@ -24,13 +29,16 @@ El Core es un sistema mínimo que contiene exclusivamente:
 - **Configuración global**: Parámetros del sistema que afectan a todos los módulos.
 
 ### 2. Módulos Independientes
+
 Cada módulo funcional (Manufacturing, IQC, Supply, Engineering, Maintenance, etc.) es:
+
 - Un **repositorio independiente** con su propio ciclo de versionado.
 - Un **paquete descargable** que se instala en `modulos-activos/<modulo>/`.
 - **Autónomo**: No depende de otros módulos para funcionar (aunque puede integrarse con ellos mediante APIs estables).
 - **Declarativo**: Expone un manifiesto (`manifiesto.json`) que declara sus rutas, componentes, permisos y dependencias.
 
 ### 3. Comunicación Core ↔ Módulos
+
 - El Core expone un **contexto de seguridad** (usuario autenticado, permisos, configuración).
 - Los módulos consumen este contexto y registran sus rutas/componentes dinámicamente.
 - La integración entre módulos se realiza mediante **eventos de dominio** (para operaciones asíncronas) o **APIs versionadas** (para operaciones síncronas).
@@ -38,6 +46,7 @@ Cada módulo funcional (Manufacturing, IQC, Supply, Engineering, Maintenance, et
 ## Consecuencias
 
 ### Positivas
+
 - **Aislamiento de fallos**: Un módulo defectuoso no afecta al Core ni a otros módulos.
 - **Actualizaciones independientes**: Cada módulo puede actualizarse sin redeployar el Core.
 - **Licenciamiento granular real**: El cliente solo descarga e instala los módulos que ha licenciado.
@@ -45,11 +54,13 @@ Cada módulo funcional (Manufacturing, IQC, Supply, Engineering, Maintenance, et
 - **Escalabilidad del ecosistema**: Nuevos módulos se agregan sin modificar el Core.
 
 ### Negativas
+
 - **Complejidad inicial**: El sistema de descarga, validación criptográfica y cargador dinámico añade complejidad al Core.
 - **Dependencia de infraestructura de distribución**: Requiere un repositorio (GitHub Releases, CDN, etc.) para distribuir módulos.
 - **Gestión de versiones**: Debe mantenerse una matriz de compatibilidad entre versiones del Core y módulos.
 
 ### Riesgos
+
 - **Compromiso del canal de distribución**: Si un atacante compromete el repositorio de módulos, podría distribuir módulos maliciosos.
   - **Mitigación**: Validación estricta de hash SHA-256 + firma criptográfica (ECDSA P-256) de cada paquete.
 - **Incompatibilidad de versiones**: Un módulo nuevo podría no ser compatible con una versión antigua del Core.
